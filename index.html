@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>KAPUR CERMAT</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🌱 KAPUR CERMAT BY KKN PPM UGM BINAR BENGKALIS 2026</h1>
+
+<p>Kalkulasi Kapur Cerdas untuk Tanah Sehat</p>
+
+<label>pH Tanah</label>
+<input type="number"
+id="ph"
+step="0.01"
+value="3.44">
+
+<small>Masukkan hasil pengukuran pH tanah.</small>
+
+<label>Luas Lahan (m²)</label>
+<input
+type="number"
+id="luas"
+placeholder="Contoh : 3200">
+
+<label>Jarak Tanam</label>
+
+<div class="row">
+
+<div>
+
+<label>Panjang (cm)</label>
+
+<input
+type="number"
+id="panjang"
+value="30">
+
+</div>
+
+<div>
+
+<label>Lebar (cm)</label>
+
+<input
+type="number"
+id="lebar"
+value="30">
+
+</div>
+
+</div>
+
+<label>Dosis Kapur per Lubang (gram)</label>
+
+<input
+type="number"
+id="dosis"
+value="1.4"
+step="0.1">
+
+<label>Jenis Kapur</label>
+
+<select id="kapur">
+
+<option selected>Dolomit</option>
+
+</select>
+
+<button onclick="hitung()">
+
+Hitung
+
+</button>
+
+<div id="hasil"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
